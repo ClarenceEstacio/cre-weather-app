@@ -1,0 +1,192 @@
+@import "tailwindcss";
+
+/* Tailwind CSS 4.1 Theme Configuration */
+@theme {
+  --color-charcoal: #2c2b30;
+  --color-slate: #4f4f51;
+  --color-cloud: #d6d6d6;
+  --color-blush: #f2c4ce;
+  --color-coral: #f58f7c;
+
+  /* Map to Tailwind color system */
+  --color-primary-50: #fef5f3;
+  --color-primary-100: #fde8e5;
+  --color-primary-200: #f2c4ce;
+  --color-primary-300: #f58f7c;
+  --color-primary-400: #f47560;
+  --color-primary-500: #f15a3f;
+
+  --color-dark-100: #e5e5e6;
+  --color-dark-200: #b8b8ba;
+  --color-dark-300: #8a8a8d;
+  --color-dark-400: #6d6d70;
+  --color-dark-500: #4f4f51;
+  --color-dark-600: #3e3d41;
+  --color-dark-700: #2c2b30;
+  --color-dark-800: #1f1e22;
+  --color-dark-900: #121114;
+
+  --animate-spin-slow: spin 3s linear infinite;
+  --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Custom CSS Variables */
+:root {
+  --gradient-main: linear-gradient(
+    135deg,
+    var(--color-blush) 0%,
+    var(--color-coral) 100%
+  );
+  --gradient-dark: linear-gradient(
+    135deg,
+    var(--color-charcoal) 0%,
+    var(--color-slate) 100%
+  );
+  --gradient-subtle: linear-gradient(
+    180deg,
+    rgba(242, 196, 206, 0.3) 0%,
+    rgba(245, 143, 124, 0.3) 100%
+  );
+}
+
+/* Reset Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  background: var(--color-charcoal);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Custom gradient backgrounds */
+.gradient-bg {
+  background: var(--gradient-main);
+  min-height: 100vh;
+}
+
+.gradient-dark {
+  background: var(--gradient-dark);
+}
+
+.gradient-subtle {
+  background: var(--gradient-subtle);
+}
+
+/* Glass morphism effect - updated for new colors */
+.glass-effect {
+  background: rgba(214, 214, 214, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(214, 214, 214, 0.2);
+  box-shadow: 0 8px 32px rgba(44, 43, 48, 0.1);
+}
+
+.glass-dark {
+  background: rgba(44, 43, 48, 0.5);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(79, 79, 81, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.glass-blush {
+  background: rgba(242, 196, 206, 0.2);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(242, 196, 206, 0.3);
+  box-shadow: 0 4px 24px rgba(242, 196, 206, 0.2);
+}
+
+/* Loading spinner - updated colors */
+.loading-spinner {
+  border: 3px solid var(--color-cloud);
+  border-top: 3px solid var(--color-coral);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Weather icons animation */
+.weather-icon {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Smooth transitions */
+.smooth-transition {
+  transition: all 0.3s ease-in-out;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* Custom utility classes for new colors */
+.text-charcoal {
+  color: var(--color-charcoal);
+}
+.text-slate {
+  color: var(--color-slate);
+}
+.text-cloud {
+  color: var(--color-cloud);
+}
+.text-blush {
+  color: var(--color-blush);
+}
+.text-coral {
+  color: var(--color-coral);
+}
+
+.bg-charcoal {
+  background-color: var(--color-charcoal);
+}
+.bg-slate {
+  background-color: var(--color-slate);
+}
+.bg-cloud {
+  background-color: var(--color-cloud);
+}
+.bg-blush {
+  background-color: var(--color-blush);
+}
+.bg-coral {
+  background-color: var(--color-coral);
+}
